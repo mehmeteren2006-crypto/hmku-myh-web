@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" aria-label="Hatay Mustafa Kemal Üniversitesi Milli Yetkinlik Hamlesi Öğrenci Kulübü Logosu">
+  <circle cx="250" cy="250" r="244" fill="#ffffff"/>
+  <!-- Top University Title -->
+  <text x="255" y="138" text-anchor="middle" font-family="'Arial Narrow', 'Chakra Petch', Impact, sans-serif" font-size="23" font-weight="700" fill="#181818" letter-spacing="-0.3" transform="rotate(-1.2 255 138)">Hatay Mustafa Kemal Üniversitesi</text>
+  <!-- Thin Crimson Line -->
+  <line x1="115" y1="150" x2="388" y2="145" stroke="#9d3731" stroke-width="2.2"/>
+
+  <!-- Crimson Star above Y -->
+  <polygon fill="#9d3731" points="274,148 283,174 310,174 288,190 296,216 274,200 252,216 260,190 238,174 265,174" transform="rotate(14 274 182)"/>
+
+  <!-- Dynamic Tilted MYH Letters matching official emblem -->
+  <g fill="#9d3731">
+    <!-- M (tilted counter-clockwise) -->
+    <polygon points="99,282 128,176 154,183 163,234 191,193 216,200 187,306 164,300 180,238 153,279 138,275 134,226 119,288"/>
+    <!-- Y (tilted clockwise) -->
+    <polygon points="195,213 221,208 241,252 256,201 282,196 254,274 259,314 234,319 229,279"/>
+    <!-- H (slightly tilted) -->
+    <polygon points="282,193 308,190 311,226 355,221 352,185 378,182 390,289 364,292 359,246 314,251 319,297 293,300"/>
+  </g>
+
+  <!-- Bottom Two-Line Subtitle -->
+  <text x="252" y="344" text-anchor="middle" font-family="'Chakra Petch', 'Arial Black', sans-serif" font-size="21.5" font-weight="700" fill="#5e5d5c" letter-spacing="0.4" transform="rotate(-1.5 252 344)">MİLLİ YETKİNLİK HAMLESİ</text>
+  <text x="253" y="376" text-anchor="middle" font-family="'Chakra Petch', 'Arial Black', sans-serif" font-size="29.5" font-weight="700" fill="#525150" letter-spacing="0.6" transform="rotate(-1.5 253 376)">ÖĞRENCİ KULÜBÜ</text>
+</svg>

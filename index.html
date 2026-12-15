@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HMKÜ Millî Yetkinlik Hamlesi Öğrenci Topluluğu (@mkumyh) | Hatay Mustafa Kemal Üniversitesi</title>
+  <meta name="description" content="Hatay Mustafa Kemal Üniversitesi Millî Yetkinlik Hamlesi Öğrenci Topluluğu (@mkumyh) resmi dijital platformu. Etkinlik kayıtları, yönetim başvuruları, yetkinlik analiz matrisi, TEKNOFEST & TÜBİTAK proje takımları ve sağa kaydırmalı saha arşivi." />
+  <link rel="icon" type="image/svg+xml" href="/images/brand/mkumyh-club-emblem.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/main.css" />
+</head>
+<body>
+  <!-- İnce Mimari Mikro-Doku Katmanı -->
+  <div class="editorial-grain" aria-hidden="true"></div>
+
+  <!-- Üst Dönemsel Açık Başvuru & Etkinlik Kayıt Duyuru Bandı -->
+  <div class="top-announcement-bar" id="top-announcement-bar" hidden></div>
+
+  <!-- Sol Sabit Sosyal Medya & Hızlı Erişim Rayı (milliyetkinlikhamlesi.com.tr İmza Bileşeni) -->
+  <aside class="page-left-social" aria-label="Hızlı Bağlantılar">
+    <a href="https://www.instagram.com/mkumyh/" target="_blank" rel="noopener noreferrer" class="social-rail-btn" title="HMKÜ MYH Instagram (@mkumyh)" aria-label="Instagram @mkumyh">
+      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="2" y="2" width="20" height="20" rx="5" />
+        <circle cx="12" cy="12" r="4.5" />
+        <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none" />
+      </svg>
+    </a>
+    <a href="#/basvuru/etkinlik" class="social-rail-btn" title="Etkinlik Kayıt & Başvuru Merkezi" aria-label="Başvuru Merkezi">
+      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M9 11l3 3L22 4" />
+        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+      </svg>
+    </a>
+    <a href="https://milliyetkinlikhamlesi.com.tr/" target="_blank" rel="noopener noreferrer" class="social-rail-btn" title="Ulusal Milli Yetkinlik Hamlesi Portalı" aria-label="Milli Yetkinlik Hamlesi Resmi Portalı">
+      <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+        <polygon points="12,2 14.9,8.6 22,9.3 16.6,14 18.2,21 12,17.3 5.8,21 7.4,14 2,9.3 9.1,8.6" />
+      </svg>
+    </a>
+    <a href="#/panel" class="social-rail-btn" title="Kulüp Yönetim Paneli" aria-label="Kulüp Yönetim Paneli">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="3" />
+        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+      </svg>
+    </a>
+  </aside>
+
+  <!-- Üst Kurumsal Navigasyon -->
+  <header class="myh-header" id="top">
+    <div class="myh-container header-row">
+      <a href="#kurumsal" class="brand-lockup" data-home-anchor="#kurumsal" aria-label="HMKÜ Milli Yetkinlik Hamlesi Ana Sayfa">
+        <div class="club-logo-circle">
+          <img
+            src="/images/brand/mkumyh-profile.jpg"
+            onerror="this.onerror=null;this.src='/images/brand/mkumyh-club-emblem.svg';"
+            alt="HMKÜ MYH Öğrenci Kulübü Logosu"
+          />
+        </div>
+        <div class="brand-divider"></div>
+        <div class="brand-wordmark-group">
+          <img
+            src="/images/brand/myh-official-white.svg"
+            alt="Milli Yetkinlik Hamlesi"
+            class="myh-wordmark-svg wordmark-on-dark"
+          />
+          <img
+            src="/images/brand/myh-official-crimson.svg"
+            alt="Milli Yetkinlik Hamlesi"
+            class="myh-wordmark-svg wordmark-on-light"
+          />
+          <span class="brand-uni-sub" data-i18n="brandSub">HATAY MUSTAFA KEMAL ÜNİVERSİTESİ ÖĞRENCİ TOPLULUĞU</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Ana Menü">
+        <a href="#duyurular" data-home-anchor="#duyurular" class="nav-item nav-item-live">
+          <span data-i18n="navAnnouncements">DUYURULAR</span>
+          <span class="nav-live-pill" id="nav-active-calls-badge">3</span>
+        </a>
+        <a href="#etkinlikler" data-home-anchor="#etkinlikler" class="nav-item" data-i18n="navEvents">FAALİYETLER</a>
+        <a href="#proje-pazari" data-home-anchor="#proje-pazari" class="nav-item" data-i18n="navProjects">PROJELER</a>
+        <a href="#yetkinlik-analizi" data-home-anchor="#yetkinlik-analizi" class="nav-item" data-i18n="navMatrix">YETKİNLİK MATRİSİ</a>
+        <a href="#yonetim" data-home-anchor="#yonetim" class="nav-item" data-i18n="navTeam">YÖNETİM</a>
+        <a href="#/basvuru/etkinlik" class="nav-item" data-i18n="navApplyPage">BAŞVURU MERKEZİ</a>
+      </nav>
+
+      <div class="header-utilities">
+        <button type="button" class="util-pill-btn" id="theme-toggle-btn" title="Tema Değiştir (MYH Bordo / Taktik Koyu / Kurumsal Açık)" aria-label="Temayı Değiştir">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4.5" />
+            <path d="M12 2v2.5M12 19.5V22M4.93 4.93l1.77 1.77M17.3 17.3l1.77 1.77M2 12h2.5M19.5 12H22" />
+          </svg>
+          <span id="theme-mode-label">BORDO</span>
+        </button>
+
+        <button type="button" class="util-pill-btn" id="lang-toggle-btn" title="Dil Değiştir / Switch Language">
+          <span id="lang-label">TR</span>
+        </button>
+
+        <button type="button" class="util-search-btn" id="open-search-btn" aria-label="Komut ve Arama (Ctrl+K)" title="Hızlı Komut & Arama (Ctrl+K)">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="16.5" y1="16.5" x2="21" y2="21" />
+          </svg>
+          <kbd class="kbd-hint">Ctrl K</kbd>
+        </button>
+
+        <a href="#/panel" class="util-pill-btn" title="Kulüp Yönetim Paneli">
+          <span>PANEL</span>
+        </a>
+
+        <a href="#/basvuru/etkinlik" class="header-join-btn" data-i18n="joinNowBtn">BAŞVUR</a>
+
+        <button type="button" class="hamburger-btn" id="open-drawer-btn" aria-label="Menüyü Aç">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sağ Krem Çekmece Menü -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden>
+    <aside class="cream-drawer" role="dialog" aria-modal="true" aria-label="Hızlı Menü ve Bülten">
+      <div class="drawer-top">
+        <div class="drawer-brand">
+          <img src="/images/brand/mkumyh-club-emblem.svg" alt="HMKÜ MYH" width="44" height="44" />
+          <div>
+            <strong>HMKÜ MYH</strong>
+            <span>36.3289° K, 36.1956° D · HATAY</span>
+          </div>
+        </div>
+        <button type="button" class="square-arrow-btn" id="close-drawer-btn" aria-label="Menüyü Kapat">✕</button>
+      </div>
+
+      <nav class="drawer-links">
+        <a href="#/basvuru/etkinlik" class="drawer-link drawer-link-accent">ETKİNLİK KATILIMCI KAYIT MERKEZİ <span>→</span></a>
+        <a href="#/basvuru/yonetim" class="drawer-link drawer-link-accent">KULÜP YÖNETİM BAŞVURU SAYFASI <span>→</span></a>
+        <a href="#/basvuru/sorgula" class="drawer-link">KAYIT SORGULA &amp; GİRİŞ BELGESİ İNDİR <span>→</span></a>
+        <a href="#/panel" class="drawer-link">KULÜP YÖNETİM PANELİ (İÇERİK EKLE) <span>→</span></a>
+        <a href="#duyurular" data-home-anchor="#duyurular" class="drawer-link">DUYURULAR &amp; AÇIK ÇAĞRILAR <span>→</span></a>
+        <a href="#etkinlikler" data-home-anchor="#etkinlikler" class="drawer-link">FAALİYET BELGESELİ &amp; FOTOĞRAFLAR <span>→</span></a>
+        <a href="#yetkinlik-analizi" data-home-anchor="#yetkinlik-analizi" class="drawer-link">YETKİNLİK &amp; KOMİTE EŞLEŞTİRME MATRİSİ <span>→</span></a>
+        <a href="#proje-pazari" data-home-anchor="#proje-pazari" class="drawer-link">PROJE PAZARI &amp; YARIŞMA TAKIMLARI <span>→</span></a>
+        <a href="#ekosistem" data-home-anchor="#ekosistem" class="drawer-link">SAVUNMA AKADEMİ &amp; 12 TEKNİK OKUL <span>→</span></a>
+        <a href="#yonetim" data-home-anchor="#yonetim" class="drawer-link">YÖNETİM &amp; KOORDİNASYON KURULU <span>→</span></a>
+        <a href="#basin-mekan" data-home-anchor="#basin-mekan" class="drawer-link">BASIN KİTİ, LOGOLAR &amp; MEKÂN REHBERİ <span>→</span></a>
+      </nav>
+
+      <div class="gold-divider"></div>
+
+      <div class="drawer-newsletter">
+        <h4>HMKÜ MYH Akademik &amp; Kariyer Bülteni</h4>
+        <p>Yeni zirve kayıtları, yarışma takımı alımları ve savunma sanayii staj takvimleri e-postanıza iletilsin.</p>
+        <form id="drawer-newsletter-form">
+          <input type="text" name="name" placeholder="Adınız Soyadınız" required />
+          <input type="email" name="email" placeholder="Öğrenci veya Kişisel E-Posta" required />
+          <label class="drawer-check">
+            <input type="checkbox" required />
+            <span>Topluluk duyuru bilgilendirmesini onaylıyorum.</span>
+          </label>
+          <button type="submit" class="btn-charcoal-full">Bültene Kayıt Ol</button>
+          <p class="form-feedback" id="drawer-newsletter-msg" hidden></p>
+        </form>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ALT SAYFA GÖRÜNÜMÜ 1: SİTE İÇİ BAŞVURU VE BELGE MERKEZİ (#/basvuru/...) -->
+  <section id="application-page-view" class="inpage-subview" hidden></section>
+
+  <!-- ALT SAYFA GÖRÜNÜMÜ 2: KULÜP YÖNETİM PANELİ (#/panel) -->
+  <section id="admin-panel-view" class="inpage-subview" hidden></section>
+
+  <!-- ANA SAYFA GÖRÜNÜMÜ -->
+  <main id="home-main-view">
+    <!-- BÖLÜM 1: HERO SLIDER & 4 ALT SEKME -->
+    <section class="hero-section" id="kurumsal">
+      <div class="myh-container">
+        <!-- Teknik Üst Koordinat & Kurumsal Referans Şeridi -->
+        <div class="blueprint-meta-strip">
+          <span>KURUM KODU: HMKÜ-SKS // MYH-2026</span>
+          <span class="bp-sep"></span>
+          <span>TAYFUR SÖKMEN KAMPÜSÜ · 36°19'44"K 36°11'44"D · ANTAKYA / HATAY</span>
+          <span class="bp-sep"></span>
+          <span>RESMİ KANAL: @MKUMYH</span>
+        </div>
+
+        <div class="hero-stage-shell">
+          <button type="button" class="square-arrow-btn hero-nav-prev" id="hero-prev-btn" aria-label="Önceki Sekme">
+            <svg viewBox="0 0 28 28" width="28" height="28">
+              <path d="M18.6 14H9.4M12.8 9.2L9.4 14l3.4 4.8" stroke="#FBEFDD" stroke-width="1.6" fill="none"/>
+            </svg>
+          </button>
+
+          <div class="hero-two-col">
+            <div class="hero-visual-col">
+              <div class="hero-emblem-matrix">
+                <span class="corner-crosshair ch-tl">+</span>
+                <span class="corner-crosshair ch-tr">+</span>
+                <span class="corner-crosshair ch-bl">+</span>
+                <span class="corner-crosshair ch-br">+</span>
+                <video
+                  class="hero-bg-video"
+                  src="/images/myh-official/home-page-dark.webm"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                ></video>
+                <div class="hero-matrix-overlay">
+                  <div class="matrix-chip-row">
+                    <span>SAVUNMA GELİŞİM</span>
+                    <span>SAVUNMA KARİYER</span>
+                    <span>TEKNOFEST</span>
+                  </div>
+                  <div class="myh-3d-monogram" aria-hidden="true">
+                    <div class="monogram-letters">
+                      <span>M</span>
+                      <span>Y</span>
+                      <span>H</span>
+                    </div>
+                    <svg class="monogram-star" viewBox="0 0 120 120">
+                      <polygon points="60,6 75,42 114,45 84,70 93,108 60,87 27,108 36,70 6,45 45,42" />
+                    </svg>
+                  </div>
+                  <div class="hero-club-pill">
+                    <img
+                      src="/images/brand/mkumyh-profile.jpg"
+                      onerror="this.onerror=null;this.src='/images/brand/mkumyh-club-emblem.svg';"
+                      alt="@mkumyh"
+                    />
+                    <div>
+                      <strong>Hatay Mustafa Kemal Üniversitesi</strong>
+                      <span>Millî Yetkinlik Hamlesi Öğrenci Kulübü · @mkumyh</span>
+                    </div>
+                  </div>
+                  <div class="ig-highlights-bar" aria-label="Öne Çıkan Koleksiyonlar">
+                    <a href="https://www.instagram.com/mkumyh/" target="_blank" rel="noopener noreferrer" class="ig-hl-chip">
+                      <img src="/images/highlights/highlight-3.jpg" onerror="this.onerror=null;this.src='/images/brand/mkumyh-club-emblem.svg';" alt="MYH" />
+                      <span>ARŞİV</span>
+                    </a>
+                    <a href="#etkinlikler" class="ig-hl-chip" data-jump-event="teknofest-saha">
+                      <img src="/images/highlights/highlight-4.jpg" onerror="this.onerror=null;this.src='/images/posts-thumb/post-17.jpg';" alt="Teknofest" />
+                      <span>TEKNOFEST</span>
+                    </a>
+                    <a href="#etkinlikler" class="ig-hl-chip" data-jump-event="zamansiz-zirve-26">
+                      <img src="/images/highlights/highlight-5.jpg" onerror="this.onerror=null;this.src='/images/posts-thumb/post-10.jpg';" alt="ZİRVE '26" />
+                      <span>ZİRVE ’26</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-content-col" id="hero-slide-content"></div>
+          </div>
+
+          <button type="button" class="square-arrow-btn hero-nav-next" id="hero-next-btn" aria-label="Sonraki Sekme">
+            <svg viewBox="0 0 28 28" width="28" height="28">
+              <path d="M9.4 14h9.2M15.2 9.2L18.6 14l-3.4 4.8" stroke="#FBEFDD" stroke-width="1.6" fill="none"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="hero-bottom-tabs" id="hero-bottom-tabs" role="tablist" aria-label="Kurumsal Sekmeler"></div>
+      </div>
+    </section>
+
+    <!-- BÖLÜM 2: DÖNEMSEL DUYURULAR, ETKİNLİK KATILIMCI ALIMI VE YÖNETİM BAŞVURU ÇAĞRILARI -->
+    <section class="announcements-hub-section" id="duyurular">
+      <div class="myh-container">
+        <div class="section-header-bar">
+          <div>
+            <span class="section-eyebrow">BÖLÜM 01 // GÜNCEL DUYURULAR, KONTENJANLI ETKİNLİK KAYITLARI VE YÖNETİM ALIMLARI</span>
+            <h2 class="section-heading">Duyurular ve Açık Başvuru Çağrıları</h2>
+            <p class="section-lead">
+              Yaklaşan faaliyetlerimiz için <strong>katılımcı kayıtlarını</strong> ve dönemlik <strong>kulüp yönetim / koordinatörlük başvurularını</strong> buradan takip edebilir; kayıt sonunda <strong>Dijital Giriş Kartınızı (.PNG)</strong> alabilirsiniz.
+            </p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a href="#/basvuru/etkinlik" class="btn-cream-solid">Etkinlik Kayıt Sayfası</a>
+            <a href="#/basvuru/yonetim" class="btn-cream-outline">Yönetim Başvurusu</a>
+            <a href="#/basvuru/sorgula" class="btn-cream-outline">Kayıt Sorgula</a>
+          </div>
+        </div>
+
+        <div class="live-recruitment-banner-grid" id="live-recruitment-cards"></div>
+
+        <div class="myh-filter-tabs" id="ann-filter-tabs" style="margin-top:26px;">
+          <button type="button" class="filter-tab-btn is-active" data-ann-filter="all">Tüm Duyurular</button>
+          <button type="button" class="filter-tab-btn" data-ann-filter="etkinlik">Etkinlik Kayıt Duyuruları</button>
+          <button type="button" class="filter-tab-btn" data-ann-filter="yonetim">Yönetim &amp; Ekip Alımları</button>
+          <button type="button" class="filter-tab-btn" data-ann-filter="genel">Kurumsal Duyurular</button>
+        </div>
+
+        <div class="announcements-cards-grid" id="announcements-cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- BÖLÜM 3: MODERN SAĞA KAYDIRMALI FAALİYET BELGESELİ VE SAHA FOTOĞRAFLARI -->
+    <section class="events-showcase-section" id="etkinlikler">
+      <div class="myh-container">
+        <div class="section-header-bar">
+          <div>
+            <span class="section-eyebrow">BÖLÜM 02 // @MKUMYH FAALİYET ARŞİVİ · 70+ DOĞRULANMIŞ SAHA FOTOĞRAFI</span>
+            <h2 class="section-heading" data-i18n="eventsHeading">Neler Yapıyoruz? Faaliyetlerimiz ve Saha Belgeseli</h2>
+            <p class="section-lead" data-i18n="eventsSub">
+              Bölgesel yapay zekâ zirvelerinden TEKNOFEST saha incelemelerine, GDG DevFest ve COP31 paydaşlıklarından kampüs stantlarımıza kadar tüm çalışmalarımızı <strong>sağa kaydırarak</strong> fotoğrafları ve öyküleriyle inceleyebilirsiniz.
+            </p>
+          </div>
+          <div class="section-header-actions" style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a href="#/panel" class="btn-cream-solid btn-sm">+ Panelden Yeni Etkinlik Ekle</a>
+            <a href="https://www.instagram.com/mkumyh/" target="_blank" rel="noopener noreferrer" class="btn-cream-outline btn-sm">
+              <span>@mkumyh Arşivi ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="myh-filter-tabs" id="event-category-tabs" role="tablist" aria-label="Etkinlik Kategorileri"></div>
+
+        <div class="featured-event-spotlight" id="featured-event-spotlight"></div>
+
+        <div class="events-deck-header">
+          <div class="deck-title-group">
+            <h3>Tüm Faaliyet Dosyaları <small id="events-count-badge"></small></h3>
+            <span class="swipe-hint">Dosya kartlarını veya her kartın içindeki fotoğraf karelerini sağa kaydırın →</span>
+          </div>
+          <div class="deck-arrows">
+            <button type="button" class="square-arrow-btn" id="events-track-prev" aria-label="Etkinlikleri Sola Kaydır">
+              <svg viewBox="0 0 28 28" width="28" height="28">
+                <path d="M18.6 14H9.4M12.8 9.2L9.4 14l3.4 4.8" stroke="#FBEFDD" stroke-width="1.6" fill="none"/>
+              </svg>
+            </button>
+            <button type="button" class="square-arrow-btn" id="events-track-next" aria-label="Etkinlikleri Sağa Kaydır">
+              <svg viewBox="0 0 28 28" width="28" height="28">
+                <path d="M9.4 14h9.2M15.2 9.2L18.6 14l-3.4 4.8" stroke="#FBEFDD" stroke-width="1.6" fill="none"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="horizontal-events-track" id="horizontal-events-track" tabindex="0" aria-label="Sağa kaydırılabilir etkinlik kartları"></div>
+        <div class="scroll-progress-rail">
+          <div class="scroll-progress-fill" id="events-scroll-progress"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BÖLÜM 4: İNTERAKTİF YETKİNLİK & KOMİTE EŞLEŞTİRME MATRİSİ (Özgün MYH Analiz Aracı) -->
+    <section class="wizard-section" id="yetkinlik-analizi">
+      <div class="myh-container">
+        <div class="section-header-bar">
+          <div>
+            <span class="section-eyebrow">BÖLÜM 03 // YETKİNLİK ANALİZ VE TASARIM ARACI · HMKÜ ÖĞRENCİ REHBERİ</span>
+            <h2 class="section-heading">Hangi Komite, Teknik Okul ve Proje Takımı Sana Uygun?</h2>
+            <p class="section-lead">
+              Öğrenim disiplininizi, üretim odağınızı ve dönem hedef çıktınızı seçin; HMKÜ MYH içerisindeki birincil komitenizi, Savunma Sanayii Akademi Teknik Okul rotanızı ve ilk 30 günlük aksiyon planınızı çıkaralım.
+            </p>
+          </div>
+        </div>
+
+        <div id="competency-wizard-mount"></div>
+      </div>
+    </section>
+
+    <!-- BÖLÜM 5: PROJE PAZARI & YARIŞMA TAKIMI İLAN PANOSU (TEKNOFEST / TÜBİTAK 2209 / ÜNİDES) -->
+    <section class="projects-board-section" id="proje-pazari">
+      <div class="myh-container">
+        <div class="section-header-bar">
+          <div>
+            <span class="section-eyebrow">BÖLÜM 04 // AÇIK PROJE TAKIMLARI VE AR-GE İLAN PANOSU</span>
+            <h2 class="section-heading">Proje Pazarı ve Aktif Yarışma Takımları</h2>
+            <p class="section-lead">
+              TEKNOFEST, TÜBİTAK 2209-A/B ve GSB ÜNİDES kapsamında takım arkadaşı arayan aktif HMKÜ MYH proje grupları. Doğrudan üstlenmek istediğiniz teknik veya operasyonel rolü seçerek başvurabilirsiniz.
+            </p>
+          </div>
+          <a href="#/basvuru/proje" class="btn-cream-solid">Tüm Takım Başvuruları</a>
+        </div>
+
+        <div class="projects-board-grid" id="projects-board-grid"></div>
+      </div>
+    </section>
+
+    <!-- BÖLÜM 6: MİLLİ YETKİNLİK HAMLESİ EKOSİSTEMİ, YAYINLAR, 12 TEKNİK OKUL & YOL HARİTASI -->
+    <section class="ecosystem-section" id="ekosistem">
+      <div class="myh-container">
+        <div class="pillar-cards-grid" id="pillar-cards-grid"></div>
+
+        <div class="stream-block">
+          <div class="stream-tabs-row" role="tablist" aria-label="Ekosistem ve Kaynak Sekmeleri">
+            <button type="button" class="stream-tab is-active" data-stream="publications">Yayınlar &amp; Öğrenci Rehberleri</button>
+            <button type="button" class="stream-tab" data-stream="schools">12 Uzmanlık Teknik Okulu</button>
+            <button type="button" class="stream-tab" data-stream="roadmap">MYH Kampüs Takvimi</button>
+          </div>
+
+          <div class="stream-carousel-shell">
+            <button type="button" class="square-arrow-btn" id="stream-prev-btn" aria-label="Sola Kaydır">
+              <svg viewBox="0 0 28 28" width="28" height="28">
+                <path d="M18.6 14H9.4M12.8 9.2L9.4 14l3.4 4.8" stroke="#FBEFDD" stroke-width="1.6" fill="none"/>
+              </svg>
+            </button>
+
+            <div class="stream-track" id="stream-track" tabindex="0"></div>
+
+            <button type="button" class="square-arrow-btn" id="stream-next-btn" aria-label="Sağa Kaydır">
+              <svg viewBox="0 0 28 28" width="28" height="28">
+                <path d="M9.4 14h9.2M15.2 9.2L18.6 14l-3.4 4.8" stroke="#FBEFDD" stroke-width="1.6" fill="none"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BÖLÜM 7: 6 ÇALIŞMA KOMİTESİ -->
+    <section class="committees-section" id="komiteler">
+      <div class="myh-container">
+        <div class="section-header-bar">
+          <div>
+            <span class="section-eyebrow">BÖLÜM 05 // ORGANİZASYONEL YAPI · 6 ÇALIŞMA KOMİTESİ</span>
+            <h2 class="section-heading" data-i18n="committeesHeading">6 Çalışma Komitemiz</h2>
+            <p class="section-lead">
+              Kulübümüzde pasif izleyici modeli uygulanmaz; her üye teknik geliştirme, akademik hibe, zirve operasyonu, kurumsal sponsorluk veya medya komitelerinden birinde sorumluluk üstlenir.
+            </p>
+          </div>
+          <a href="#/basvuru/yonetim" class="btn-cream-solid">Komite Başvurusu</a>
+        </div>
+
+        <div class="committees-grid" id="committees-grid"></div>
+      </div>
+    </section>
+
+    <!-- BÖLÜM 8: SAYILARLA MİLLİ YETKİNLİK HAMLESİ -->
+    <section class="numbers-section" id="sayilarla">
+      <div class="myh-container">
+        <h2 class="numbers-main-title">SAYILARLA MİLLİ YETKİNLİK HAMLESİ</h2>
+        <p class="numbers-sub-cat" id="numbers-category-title"></p>
+
+        <div class="numbers-carousel-row">
+          <button type="button" class="square-arrow-btn" id="numbers-prev-btn" aria-label="Önceki İstatistik Grubu">
+            <svg viewBox="0 0 28 28" width="28" height="28">
+              <path d="M18.6 14H9.4M12.8 9.2L9.4 14l3.4 4.8" stroke="#FBEFDD" stroke-width="1.6" fill="none"/>
+            </svg>
+          </button>
+
+          <div class="numbers-columns" id="numbers-columns"></div>
+
+          <button type="button" class="square-arrow-btn" id="numbers-next-btn" aria-label="Sonraki İstatistik Grubu">
+            <svg viewBox="0 0 28 28" width="28" height="28">
+              <path d="M9.4 14h9.2M15.2 9.2L18.6 14l-3.4 4.8" stroke="#FBEFDD" stroke-width="1.6" fill="none"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- BÖLÜM 9: YÖNETİM & KOORDİNASYON EKİBİ (Sonradan Yüklemeye Hazır Boş Kadro) -->
+    <section class="team-section" id="yonetim">
+      <div class="myh-container">
+        <div class="section-header-bar">
+          <div>
+            <span class="section-eyebrow">BÖLÜM 06 // 2026 – 2027 AKADEMİK DÖNEMİ · YÖNETİM VE KOORDİNASYON KURULU</span>
+            <h2 class="section-heading" data-i18n="teamHeading">Yönetim Ekibimiz</h2>
+            <p class="section-lead">
+              Topluluğumuzun akademik danışmanlık, yönetim kurulu ve komite koordinatörlüğü kadrosu. <span class="team-ready-note">(Kadro kartları fotoğraf ve üye bilgilerinin yüklenmesi için hazır bırakılmıştır.)</span>
+            </p>
+          </div>
+          <div class="team-admin-controls" style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a href="#/basvuru/yonetim" class="btn-cream-solid btn-sm">Yönetim Başvurusu Yap</a>
+            <button type="button" class="btn-cream-outline btn-sm" id="open-team-editor-btn">
+              <span>Kadro Yükle (Yönetim Paneli)</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="team-grid" id="team-grid"></div>
+      </div>
+    </section>
+
+    <!-- BÖLÜM 10: PAYDAŞLARIMIZ & KURUMSAL SPONSORLUK DOSYASI -->
+    <section class="partners-section" id="paydaslar">
+      <div class="myh-container">
+        <div class="section-header-bar">
+          <div>
+            <span class="section-eyebrow">BÖLÜM 07 // ÜNİVERSİTE – SEKTÖR İŞ BİRLİĞİ · KURUMSAL PAYDAŞLIK</span>
+            <h2 class="section-heading" data-i18n="partnersHeading">Paydaşlarımız ve Sponsorluk Paketleri</h2>
+            <p class="section-lead">
+              Faaliyet ve projelerimizde birlikte yol yürüdüğümüz kurumlar ile şirketler için sunduğumuz kampüs görünürlüğü, staj/yetenek havuzu ve zirve sponsorluğu modelleri.
+            </p>
+          </div>
+          <a href="#uyelik" class="btn-cream-solid" data-select-tab="sponsor">Kurumsal İş Birliği Teklifi</a>
+        </div>
+
+        <div class="partners-strip" id="partners-strip"></div>
+        <div class="sponsorship-grid" id="sponsorship-grid"></div>
+      </div>
+    </section>
+
+    <!-- BÖLÜM 11: BASIN & VEKTÖREL LOGO KİTİ + KAMPÜS & ETKİNLİK MEKÂNLARI REHBERİ -->
+    <section class="press-venues-section" id="basin-mekan">
+      <div class="myh-container">
+        <div class="press-venues-grid">
+          <div class="cream-panel">
+            <span class="box-kicker">PAYDAŞ KULÜPLER VE BASIN İÇİN KURUMSAL KİMLİK KİTİ</span>
+            <h3>Resmi Vektörel Logolar &amp; Renk Sistemi</h3>
+            <p style="font-size:13.5px;color:#333;margin:6px 0 14px;">
+              Ortak zirve afişlerinde, paydaş duyurularında ve üniversite belgelerinde kulüp armamızı bozulmadan kullanabilmeniz için ölçeklenebilir SVG dosyaları ve kurumsal renk kodları:
+            </p>
+            <div class="brand-swatches-row" id="brand-swatches-row"></div>
+            <div class="brand-assets-list" id="brand-assets-list"></div>
+          </div>
+
+          <div class="cream-panel">
+            <span class="box-kicker">KAMPÜS VE BÖLGESEL ETKİNLİK NOKTALARI</span>
+            <h3>Faaliyet Mekânları &amp; Koordinat Rehberi</h3>
+            <p style="font-size:13.5px;color:#333;margin:6px 0 14px;">
+              Kampüs toplantılarımızın, tanıtım standımızın ve bölgesel ortak zirvelerimizin gerçekleştirildiği resmi yerleşkeler:
+            </p>
+            <div class="venues-list" id="venues-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BÖLÜM 12: HIZLI ÜYELİK, SSS & HMKÜ RESMİ İLETİŞİM -->
+    <section class="onboarding-section" id="uyelik">
+      <div class="myh-container">
+        <div class="join-faq-layout">
+          <div class="application-card">
+            <div class="app-form-tabs" role="tablist">
+              <button type="button" class="app-tab is-active" data-formtab="member">Hızlı Öğrenci Üyelik Kaydı</button>
+              <button type="button" class="app-tab" data-formtab="sponsor">Kurumsal Paydaş &amp; Sponsorluk</button>
+            </div>
+
+            <form id="member-application-form" class="myh-form">
+              <div class="form-two-col">
+                <div class="field">
+                  <label for="m-name">Ad Soyad *</label>
+                  <input id="m-name" name="name" type="text" placeholder="Örn: Ahmet Yılmaz" required />
+                </div>
+                <div class="field">
+                  <label for="m-phone">Telefon (WhatsApp Grubu İçin) *</label>
+                  <input id="m-phone" name="phone" type="tel" placeholder="05XX XXX XX XX" required />
+                </div>
+              </div>
+
+              <div class="form-two-col">
+                <div class="field">
+                  <label for="m-email">E-Posta Adresi *</label>
+                  <input id="m-email" name="email" type="email" placeholder="ornek@ogr.mku.edu.tr" required />
+                </div>
+                <div class="field">
+                  <label for="m-grade">Sınıf / Düzey *</label>
+                  <select id="m-grade" name="grade" required>
+                    <option value="Hazırlık / 1. Sınıf">Hazırlık / 1. Sınıf</option>
+                    <option value="2. Sınıf">2. Sınıf</option>
+                    <option value="3. Sınıf">3. Sınıf</option>
+                    <option value="4. Sınıf">4. Sınıf</option>
+                    <option value="Yüksek Lisans / Doktora">Yüksek Lisans / Doktora</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-two-col">
+                <div class="field">
+                  <label for="m-department">Fakülte / Bölüm (HMKÜ) *</label>
+                  <input id="m-department" name="department" type="text" placeholder="Örn: Bilgisayar Mühendisliği / İİBF" required />
+                </div>
+                <div class="field">
+                  <label for="m-committee">Tercih Edilen Komite *</label>
+                  <select id="m-committee" name="committee" required>
+                    <option value="Yapay Zekâ, Yazılım & Veri Bilimi">KOM-01 · Yapay Zekâ, Yazılım &amp; Veri Bilimi</option>
+                    <option value="Savunma Teknolojileri & TEKNOFEST">KOM-02 · Savunma Teknolojileri &amp; TEKNOFEST</option>
+                    <option value="Ar-Ge, TÜBİTAK & Girişimcilik">KOM-03 · Ar-Ge, TÜBİTAK &amp; Girişimcilik</option>
+                    <option value="Zirve & Etkinlik Operasyonları">KOM-04 · Zirve &amp; Etkinlik Operasyonları</option>
+                    <option value="Kurumsal İletişim & Sponsorluk">KOM-05 · Kurumsal İletişim &amp; Sponsorluk</option>
+                    <option value="Medya, İçerik & Görsel Tasarım">KOM-06 · Medya, İçerik &amp; Görsel Tasarım</option>
+                    <option value="Genel Üye (Duyuru & Etkinlik Katılımı)">Genel Üye (Duyuru &amp; Etkinlik Katılımı)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="m-links">LinkedIn / GitHub / Portfolyo (Kulüp CV Havuzu İçin)</label>
+                <input id="m-links" name="links" type="text" placeholder="https://linkedin.com/in/... veya github.com/..." />
+              </div>
+
+              <div class="field">
+                <label for="m-note">İlgi Alanların, Katılmak İstediğin Projeler veya Notun</label>
+                <textarea id="m-note" name="note" rows="2" placeholder="TEKNOFEST takımı, zirve operasyonu, yazılım/tasarım katkısı vb."></textarea>
+              </div>
+
+              <label class="checkbox-line">
+                <input type="checkbox" name="cvPool" checked />
+                <span>Staj ve kariyer fırsatları için bilgilerimin HMKÜ MYH Yetenek &amp; Özgeçmiş Havuzunda yer almasını istiyorum.</span>
+              </label>
+
+              <button type="submit" class="btn-charcoal-full">Üyelik Kaydımı Oluştur ve Belge Üret</button>
+              <div class="form-result-box" id="member-form-result" hidden></div>
+            </form>
+
+            <form id="sponsor-application-form" class="myh-form" hidden>
+              <div class="form-two-col">
+                <div class="field">
+                  <label for="s-org">Kurum / Şirket / Topluluk Adı *</label>
+                  <input id="s-org" name="org" type="text" placeholder="Kurum Adı" required />
+                </div>
+                <div class="field">
+                  <label for="s-person">Yetkili Ad Soyad &amp; Unvan *</label>
+                  <input id="s-person" name="person" type="text" placeholder="Ad Soyad" required />
+                </div>
+              </div>
+              <div class="form-two-col">
+                <div class="field">
+                  <label for="s-email">Kurumsal E-Posta *</label>
+                  <input id="s-email" name="email" type="email" placeholder="iletisim@kurum.com.tr" required />
+                </div>
+                <div class="field">
+                  <label for="s-type">İş Birliği Modeli *</label>
+                  <select id="s-type" name="type">
+                    <option value="Ana / Platin Sponsorluk">Ana / Platin Zirve Sponsorluğu</option>
+                    <option value="Altın Sponsorluk">Altın Sponsorluk &amp; Fuaye Standı</option>
+                    <option value="Konuşmacı / Teknik Atölye">Konuşmacı / Kampüs Teknik Atölyesi</option>
+                    <option value="Teknik Gezi / Staj İş Birliği">Teknik Gezi &amp; Staj / Yetenek Havuzu</option>
+                    <option value="Topluluklar Arası Ortak Etkinlik">Öğrenci Toplulukları Ortak Etkinliği</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="s-msg">İş Birliği Detayları *</label>
+                <textarea id="s-msg" name="msg" rows="4" placeholder="Planlanan dönem, hedef kitle veya sponsorluk kapsamı..." required></textarea>
+              </div>
+              <button type="submit" class="btn-charcoal-full">İş Birliği Teklifini Kaydet</button>
+              <div class="form-result-box" id="sponsor-form-result" hidden></div>
+            </form>
+          </div>
+
+          <div class="faq-contact-col">
+            <div class="faq-box">
+              <span class="box-kicker">SIKÇA SORULAN SORULAR</span>
+              <h3>Kurumsal ve Üyelik Rehberi</h3>
+              <div class="faq-accordion" id="faq-accordion"></div>
+            </div>
+
+            <div class="campus-contact-card">
+              <span class="box-kicker">RESMİ BİRİM VE İLETİŞİM</span>
+              <h3>Hatay Mustafa Kemal Üniversitesi</h3>
+              <p><strong>Yerleşke:</strong> Tayfur Sökmen Kampüsü, Alahan — Antakya / Hatay</p>
+              <p><strong>Bağlı Birim:</strong> Sağlık, Kültür ve Spor Daire Başkanlığı — Millî Yetkinlik Hamlesi Öğrenci Kulübü</p>
+              <p><strong>Resmi İletişim:</strong> <a href="https://www.instagram.com/mkumyh/" target="_blank" rel="noopener noreferrer">instagram.com/mkumyh ↗</a></p>
+              <p><strong>Başvuru &amp; Sorgulama:</strong> <a href="#/basvuru/etkinlik">Site İçi Başvuru Merkezi →</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Kurumsal Krem Alt Bilgi -->
+  <footer class="myh-footer">
+    <div class="myh-container">
+      <div class="footer-top-grid">
+        <div class="footer-brand-col">
+          <div class="footer-logos-row">
+            <img src="/images/brand/mkumyh-club-emblem.svg" alt="HMKÜ MYH Kulüp Logosu" class="footer-club-emblem" />
+            <img src="/images/brand/myh-official-crimson.svg" alt="Milli Yetkinlik Hamlesi" class="footer-myh-svg" />
+          </div>
+          <p class="footer-tagline">
+            Hatay Mustafa Kemal Üniversitesi Millî Yetkinlik Hamlesi Öğrenci Topluluğu (@mkumyh) — Geleceğin yetkinliklerini atölyeler, Ar-Ge projeleri ve üniversite-sektör iş birlikleriyle kampüsümüzde inşa ediyoruz.
+          </p>
+        </div>
+
+        <div class="footer-nav-col">
+          <h4>KURUMSAL &amp; ARŞİV</h4>
+          <a href="#duyurular" data-home-anchor="#duyurular">Güncel Duyurular</a>
+          <a href="#etkinlikler" data-home-anchor="#etkinlikler">Faaliyet Belgeseli</a>
+          <a href="#yetkinlik-analizi" data-home-anchor="#yetkinlik-analizi">Yetkinlik Matrisi</a>
+          <a href="#proje-pazari" data-home-anchor="#proje-pazari">Proje Pazarı</a>
+          <a href="#basin-mekan" data-home-anchor="#basin-mekan">Basın &amp; Logo Kiti</a>
+        </div>
+
+        <div class="footer-nav-col">
+          <h4>BAŞVURU &amp; YÖNETİM</h4>
+          <a href="#/basvuru/etkinlik">Etkinlik Katılımcı Kaydı</a>
+          <a href="#/basvuru/yonetim">Kulüp Yönetim Başvurusu</a>
+          <a href="#/basvuru/proje">Proje Takımı Başvurusu</a>
+          <a href="#/basvuru/sorgula">Kayıt &amp; Belge Sorgulama</a>
+          <a href="#/panel">Kulüp Yönetim Paneli</a>
+        </div>
+
+        <div class="footer-social-col">
+          <h4>Resmi Bağlantılar</h4>
+          <div class="footer-social-icons">
+            <a href="https://www.instagram.com/mkumyh/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @mkumyh" title="@mkumyh">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4.5" />
+                <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a href="https://x.com/SavunmaAkademi" target="_blank" rel="noopener noreferrer" aria-label="X / Savunma Sanayii Akademi" title="Savunma Sanayii Akademi X">
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/company/savunmasanayiiakademi" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="Savunma Sanayii Akademi LinkedIn">
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor">
+                <path d="M6.94 8.5H3.56V20h3.38V8.5ZM5.25 3A1.97 1.97 0 0 0 3.28 4.97c0 1.08.88 1.97 1.97 1.97a1.97 1.97 0 0 0 0-3.94ZM20.44 13.02c0-3.47-1.85-5.08-4.33-5.08-1.99 0-2.89 1.1-3.39 1.87V8.5H9.34c.04.96 0 11.5 0 11.5h3.38v-6.42c0-.34.03-.69.13-.93.27-.69.89-1.4 1.93-1.4 1.36 0 1.91 1.04 1.91 2.56V20h3.38v-6.98h.37Z"/>
+              </svg>
+            </a>
+          </div>
+          <p class="footer-dm-note">Doğrudan iletişim için resmi Instagram hesabımız <strong>@mkumyh</strong> üzerinden yönetim kurulumuza ulaşabilirsiniz.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div class="auspices-note">
+          <span class="crimson-dot"></span>
+          <span>Ulusal <strong>Milli Yetkinlik Hamlesi</strong> vizyonu doğrultusunda Hatay Mustafa Kemal Üniversitesi öğrencileri tarafından yürütülmektedir.</span>
+        </div>
+        <div class="copyright-note">
+          © 2026 HMKÜ Millî Yetkinlik Hamlesi Öğrenci Topluluğu (@mkumyh). Tüm hakları saklıdır.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sabit Yukarı Çık Butonu -->
+  <button type="button" class="page-to-top" id="scroll-top-btn" aria-label="Sayfa Başına Dön" hidden>
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2">
+      <path d="M12 19V5M6 11l6-6 6 6" />
+    </svg>
+  </button>
+
+  <!-- MODAL 1: TAM EKRAN FAALİYET FOTOĞRAF GALERİSİ LIGHTBOX -->
+  <div class="myh-modal" id="lightbox-modal" hidden role="dialog" aria-modal="true" aria-label="Etkinlik Fotoğraf Galerisi">
+    <div class="lightbox-shell">
+      <div class="lightbox-top">
+        <div>
+          <span class="lb-counter" id="lb-counter">1 / 20</span>
+          <h3 id="lb-title">Etkinlik Başlığı</h3>
+        </div>
+        <div class="lb-top-actions">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn-cream-outline btn-sm" id="lb-ig-link">Instagram Kaydı ↗</a>
+          <button type="button" class="square-arrow-btn" id="lb-close-btn" aria-label="Kapat">✕</button>
+        </div>
+      </div>
+
+      <div class="lightbox-stage">
+        <button type="button" class="square-arrow-btn lb-prev" id="lb-prev-btn" aria-label="Önceki Fotoğraf">
+          <svg viewBox="0 0 28 28" width="28" height="28">
+            <path d="M18.6 14H9.4M12.8 9.2L9.4 14l3.4 4.8" stroke="#FBEFDD" stroke-width="1.6" fill="none"/>
+          </svg>
+        </button>
+        <div class="lb-img-wrap">
+          <img id="lb-main-img" src="" alt="" />
+        </div>
+        <button type="button" class="square-arrow-btn lb-next" id="lb-next-btn" aria-label="Sonraki Fotoğraf">
+          <svg viewBox="0 0 28 28" width="28" height="28">
+            <path d="M9.4 14h9.2M15.2 9.2L18.6 14l-3.4 4.8" stroke="#FBEFDD" stroke-width="1.6" fill="none"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox-bottom">
+        <div class="lb-thumbs-strip" id="lb-thumbs-strip"></div>
+        <p class="lb-desc" id="lb-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: KOMUT PALETİ VE SİTE İÇİ HIZLI ARAMA (Ctrl+K) -->
+  <div class="myh-modal" id="search-modal" hidden role="dialog" aria-modal="true" aria-label="Komut ve Arama Paleti">
+    <div class="dialog-box">
+      <div class="dialog-head">
+        <div>
+          <span class="box-kicker">HIZLI ERİŞİM &amp; KOMUT PALETİ (CTRL + K)</span>
+          <h3>Faaliyet, Proje Takımı, Teknik Okul veya Sayfa Ara</h3>
+        </div>
+        <button type="button" class="square-arrow-btn" id="close-search-btn" aria-label="Aramayı Kapat">✕</button>
+      </div>
+      <input type="search" id="global-search-input" class="search-big-input" placeholder="Zamansız Zirve, TEKNOFEST, İHA, Yapay Zekâ Okulu, Yönetim Başvurusu..." autocomplete="off" />
+      <div class="search-results-list" id="global-search-results"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: ZAMANSIZ ZİRVE '26 — 9 KONUŞMACI & OTURUM DOSYASI -->
+  <div class="myh-modal" id="speakers-modal" hidden role="dialog" aria-modal="true" aria-label="Zamansız Zirve 26 Konuşmacı Kadrosu">
+    <div class="dialog-box dialog-wide">
+      <div class="dialog-head">
+        <div>
+          <span class="box-kicker">FAAL-26/01 · OTURUM VE KONUŞMACI KATALOĞU</span>
+          <h3>Zamansız Zirve ’26 — 9 Konuşmacı ve Tematik Oturumlar</h3>
+        </div>
+        <button type="button" class="square-arrow-btn" id="close-speakers-modal-btn" aria-label="Kapat">✕</button>
+      </div>
+      <div class="speakers-roster-grid" id="speakers-roster-grid"></div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
