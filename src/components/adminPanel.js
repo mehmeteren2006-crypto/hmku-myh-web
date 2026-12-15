@@ -905,12 +905,12 @@ export function renderAdminPanel({
         </div>
 
         <div class="cream-panel">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
             <div>
               <span class="box-kicker">AKTİF PROJE PAZARI (${projectTeams.length})</span>
               <h3>Mevcut Proje Takımları</h3>
             </div>
-            <div style="display:flex;gap:8px;">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
               <button type="button" class="btn-crimson-solid btn-sm" id="export-projects-js-btn">projectsData.js İndir</button>
               <button type="button" class="btn-outline-dark btn-sm" id="reset-projects-btn">Sıfırla</button>
             </div>
@@ -1014,7 +1014,7 @@ export function renderAdminPanel({
             <h3>Gelen Başvurular (${filtered.length} Kayıt)</h3>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <select id="sub-filter-cat" style="padding:8px 10px;border:1px solid #c5a16b;">
+            <select id="sub-filter-cat" style="padding:8px 10px;border:1px solid #c5a16b;max-width:100%;">
               <option value="all" ${panelState.subFilterCat === 'all' ? 'selected' : ''}>Tüm Başvuru Türleri (${submissions.length})</option>
               <option value="etkinlik" ${panelState.subFilterCat === 'etkinlik' ? 'selected' : ''}>Etkinlik Kayıtları (${submissions.filter((s) => s.category === 'etkinlik').length})</option>
               <option value="yonetim" ${panelState.subFilterCat === 'yonetim' ? 'selected' : ''}>Yönetim Başvuruları (${submissions.filter((s) => s.category === 'yonetim').length})</option>

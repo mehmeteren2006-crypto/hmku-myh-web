@@ -25,6 +25,8 @@
   --myh-border-on-bg: rgba(251, 239, 221, 0.34);
   --myh-pill-bg: rgba(0, 0, 0, 0.24);
   --myh-shadow: 0 10px 32px rgba(0, 0, 0, 0.28);
+  --myh-scroll-track: #ac403a;
+  --myh-scroll-thumb: #762925;
   --font-main: 'Chakra Petch', system-ui, -apple-system, sans-serif;
 }
 
@@ -40,6 +42,8 @@ body.light-mode {
   --myh-border-on-bg: rgba(157, 55, 49, 0.28);
   --myh-pill-bg: rgba(157, 55, 49, 0.1);
   --myh-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  --myh-scroll-track: #ece8e1;
+  --myh-scroll-thumb: #9d3731;
 }
 
 *,
@@ -52,8 +56,10 @@ body.light-mode {
 
 html {
   scroll-behavior: smooth;
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-x: clip;
   scrollbar-width: thin;
-  scrollbar-color: #762925 #ac403a;
 }
 
 ::-webkit-scrollbar {
@@ -62,11 +68,11 @@ html {
 }
 
 ::-webkit-scrollbar-track {
-  background: #ac403a;
+  background: var(--myh-scroll-track, #241918);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #762925;
+  background: var(--myh-scroll-thumb, #762925);
 }
 
 body {
@@ -74,7 +80,10 @@ body {
   background-color: var(--myh-bg);
   color: var(--myh-text-on-bg);
   line-height: 1.6;
+  max-width: 100%;
   overflow-x: hidden;
+  overflow-x: clip;
+  scrollbar-color: var(--myh-scroll-thumb) var(--myh-scroll-track);
   transition: background-color 0.4s ease, color 0.4s ease;
 }
 
@@ -145,6 +154,9 @@ body.light-mode .social-rail-btn {
   position: sticky;
   top: 0;
   z-index: 100;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
   background: rgba(157, 55, 49, 0.94);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--myh-border-on-bg);
@@ -428,6 +440,40 @@ body.light-mode .header-join-btn:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
+}
+
+.drawer-quick-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.drawer-ctrl-btn {
+  padding: 8px 6px;
+  background: #ffffff;
+  color: #191919;
+  border: 1px solid var(--myh-gold);
+  border-radius: 0;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.drawer-ctrl-btn strong {
+  color: #9d3731;
+}
+
+.drawer-ctrl-btn:hover {
+  background: #9d3731;
+  border-color: #9d3731;
+  color: #ffffff;
+}
+
+.drawer-ctrl-btn:hover strong {
+  color: #fbefdd;
 }
 
 .drawer-brand {
@@ -2758,104 +2804,7 @@ body.light-mode .ob-num {
   cursor: pointer;
 }
 
-/* ==========================================================================
-   RESPONSIVE UYUMLULUK
-   ========================================================================== */
-@media (max-width: 1380px) {
-  .util-search-btn span {
-    display: none;
-  }
-}
-
-@media (max-width: 1260px) {
-  .desktop-nav {
-    display: none;
-  }
-}
-
-@media (max-width: 1180px) {
-  .page-left-social {
-    display: none;
-  }
-  .desktop-nav {
-    display: none;
-  }
-  .hero-two-col {
-    grid-template-columns: 1fr;
-  }
-  .pillar-cards-grid,
-  .committees-grid,
-  .sponsorship-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .team-grid,
-  .partners-strip {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .spotlight-top-grid,
-  .join-faq-layout {
-    grid-template-columns: 1fr;
-  }
-  .footer-top-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-@media (max-width: 760px) {
-  .myh-container {
-    padding: 0 16px;
-  }
-  .util-search-btn span,
-  .brand-uni-sub {
-    display: none;
-  }
-  .myh-wordmark-svg {
-    height: 26px;
-  }
-  .hero-stage-shell {
-    grid-template-columns: 1fr;
-  }
-  .hero-nav-prev,
-  .hero-nav-next {
-    display: none;
-  }
-  .hero-bottom-tabs {
-    grid-template-columns: 1fr 1fr;
-  }
-  .hero-highlights-grid,
-  .pillar-cards-grid,
-  .committees-grid,
-  .sponsorship-grid,
-  .team-grid,
-  .partners-strip,
-  .onboarding-steps,
-  .form-two-col,
-  .footer-top-grid {
-    grid-template-columns: 1fr;
-  }
-  .numbers-columns {
-    grid-template-columns: 1fr 1fr;
-    row-gap: 18px;
-  }
-  .number-col:nth-child(2) {
-    border-right: none;
-  }
-  .event-slide-card {
-    flex: 0 0 88vw;
-  }
-  .filmstrip-frame {
-    flex: 0 0 250px;
-    height: 190px;
-  }
-  .project-match-banner,
-  .section-header-bar {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-  .te-row {
-    grid-template-columns: 1fr;
-  }
-}
+/* (Tüm responsive kırılım kuralları dosya sonundaki birleşik sistemde yönetilir) */
 
 
 /* ==========================================================================
@@ -3406,25 +3355,6 @@ body.light-mode .app-main-tab.is-active {
   text-transform: uppercase;
 }
 
-@media (max-width: 1100px) {
-  .live-recruitment-banner-grid,
-  .announcements-cards-grid,
-  .app-split-grid,
-  .admin-two-col,
-  .app-page-nav-tabs,
-  .admin-nav-tabs {
-    grid-template-columns: 1fr;
-  }
-}
-
-
-/* ==========================================================================
-    FAZ 2 EDİTÖRYEL & MÜHENDİSLİK TASARIM SİSTEMİ GENİŞLETMESİ
-   - Taktik Koyu Mod (body.tactical-dark)
-   - Mimari Mikro-Doku, Koordinat Cetveli & Crosshair (+) İşaretçileri
-   - Yetkinlik Matrisi Sihirbazı, Proje Pazarı, Basın/Logo Kiti & Konuşmacı Kataloğu
-   ========================================================================== */
-
 body.tactical-dark {
   --myh-bg: #131111;
   --myh-bg-deep: #0b0a0a;
@@ -3435,10 +3365,16 @@ body.tactical-dark {
   --myh-text-muted-on-bg: #cbbfa9;
   --myh-border-on-bg: rgba(197, 161, 107, 0.32);
   --myh-pill-bg: rgba(255, 255, 255, 0.08);
+  --myh-scroll-track: #1a1717;
+  --myh-scroll-thumb: #575756;
 }
 
 body.tactical-dark .myh-header {
   background: rgba(19, 17, 17, 0.94);
+}
+
+body.tactical-dark .events-showcase-section {
+  background: #181515;
 }
 
 .editorial-grain {
@@ -3631,6 +3567,8 @@ body.light-mode .wiz-opt-btn.is-selected {
   padding: 1px 6px;
   background: #9d3731;
   color: #ffffff;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 body.light-mode .wiz-opt-btn.is-selected .wiz-code {
@@ -3954,23 +3892,588 @@ body.light-mode .projects-board-section {
   line-height: 1.45;
 }
 
-@media (max-width: 1150px) {
-  .wizard-matrix-grid,
-  .projects-board-grid,
-  .press-venues-grid,
-  .app-five-tabs,
-  .admin-five-tabs {
-    grid-template-columns: 1fr;
+/* ==========================================================================
+   BİRLEŞİK TAM RESPONSIVE MİMARİSİ (1420px / 1160px / 760px / 480px / 370px)
+   ========================================================================== */
+
+/* 1. Orta & Standart Dizüstü Ekranlar (1280px - 1420px: Masaüstü menü korunur, 0px taşma) */
+@media (max-width: 1420px) {
+  .myh-container {
+    padding: 0 22px;
   }
-  .speakers-roster-grid {
-    grid-template-columns: 1fr 1fr;
+
+  .brand-uni-sub,
+  #theme-mode-label,
+  .kbd-hint {
+    display: none;
+  }
+
+  #theme-toggle-btn,
+  .util-search-btn {
+    width: 34px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .desktop-nav {
+    gap: 10px;
+  }
+
+  .nav-item {
+    font-size: 12px;
+  }
+
+  .header-utilities {
+    gap: 6px;
   }
 }
 
-@media (max-width: 720px) {
-  .wiz-options-list,
-  .brand-swatches-row,
+/* 2. Küçük Dizüstü & Yatay Tabletler (<= 1160px: Çekmece menüye geçiş, 2 sütunlu kartlar) */
+@media (max-width: 1160px) {
+  .page-left-social,
+  .desktop-nav {
+    display: none;
+  }
+
+  .header-row {
+    min-height: 74px;
+  }
+
+  .hero-stage-shell {
+    min-height: 0;
+  }
+
+  .hero-two-col {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .hero-content-col {
+    order: -1;
+    padding-right: 0;
+  }
+
+  .hero-emblem-matrix {
+    min-height: 330px;
+  }
+
+  .pillar-cards-grid,
+  .committees-grid,
+  .sponsorship-grid,
+  .team-grid,
+  .partners-strip,
+  .announcements-cards-grid,
   .speakers-roster-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .spotlight-top-grid,
+  .join-faq-layout,
+  .live-recruitment-banner-grid,
+  .wizard-matrix-grid,
+  .projects-board-grid,
+  .press-venues-grid,
+  .app-split-grid,
+  .admin-two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .dossier-card {
+    position: static;
+  }
+
+  /* Alt Sayfa & Panel 5'li Sekme Çubuğu: Mobilde ve Tablette Yatay Kaydırmalı Şerit */
+  .app-page-nav-tabs,
+  .admin-nav-tabs,
+  .app-five-tabs,
+  .admin-five-tabs {
+    display: flex;
+    overflow-x: auto;
+    gap: 8px;
+    padding-bottom: 6px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+  }
+
+  .app-main-tab {
+    flex: 0 0 auto;
+    min-width: 190px;
+    padding: 11px 14px;
+    scroll-snap-align: start;
+  }
+
+  .footer-top-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+}
+
+/* 3. Dikey Tablet & Tüm Mobil Telefonlar (<= 760px) */
+@media (max-width: 760px) {
+  .myh-container {
+    padding: 0 16px;
+  }
+
+  /* Üst Duyuru Bandı Kompakt Görünüm */
+  .top-announcement-bar {
+    font-size: 11.5px;
+    padding: 6px 0;
+  }
+
+  .top-ann-inner {
+    gap: 6px;
+  }
+
+  .top-ann-pill {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .top-ann-items .top-ann-pill:nth-child(n + 2) {
+    display: none;
+  }
+
+  /* Mobil Header: Sıfır Yatay Taşma */
+  .header-row {
+    min-height: 64px;
+    gap: 8px;
+  }
+
+  .brand-lockup {
+    gap: 8px;
+    min-width: 0;
+    flex-shrink: 1;
+  }
+
+  .club-logo-circle {
+    width: 38px;
+    height: 38px;
+  }
+
+  .brand-divider {
+    height: 26px;
+  }
+
+  .myh-wordmark-svg {
+    height: 22px;
+    max-width: 112px;
+  }
+
+  .header-panel-link,
+  #lang-toggle-btn {
+    display: none;
+  }
+
+  .header-utilities {
+    gap: 6px;
+  }
+
+  #theme-toggle-btn,
+  .util-search-btn {
+    width: 32px;
+    height: 32px;
+  }
+
+  .header-join-btn {
+    height: 32px;
+    padding: 0 11px;
+    font-size: 12px;
+  }
+
+  .hamburger-btn {
+    width: 34px;
+    height: 32px;
+    padding: 0 5px;
+  }
+
+  /* Hero Mobil */
+  .hero-section {
+    padding: 18px 0 34px;
+  }
+
+  .blueprint-meta-strip {
+    font-size: 10px;
+    padding: 7px 10px;
+    gap: 4px 10px;
+    justify-content: flex-start;
+  }
+
+  .bp-sep {
+    display: none;
+  }
+
+  .hero-stage-shell {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .hero-nav-prev,
+  .hero-nav-next {
+    display: none;
+  }
+
+  .hero-slide-title {
+    font-size: 1.48rem;
+  }
+
+  .hero-slide-p {
+    font-size: 14.5px;
+  }
+
+  .hero-cta-row {
+    gap: 8px;
+  }
+
+  .hero-cta-row > a,
+  .hero-cta-row > button {
+    flex: 1 1 auto;
+    justify-content: center;
+    text-align: center;
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .hero-emblem-matrix {
+    min-height: 265px;
+  }
+
+  .hero-matrix-overlay {
+    padding: 16px 14px;
+    gap: 10px;
+  }
+
+  .monogram-letters {
+    font-size: 48px;
+  }
+
+  .monogram-star {
+    width: 86px;
+    height: 86px;
+  }
+
+  .ig-highlights-bar {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .hero-bottom-tabs {
+    grid-template-columns: 1fr 1fr;
+    margin-top: 20px;
+  }
+
+  .hero-tab-btn {
+    padding: 11px 12px;
+    font-size: 13px;
+  }
+
+  /* Bölüm Boşlukları & İç Paneller */
+  .events-showcase-section,
+  .ecosystem-section,
+  .committees-section,
+  .numbers-section,
+  .team-section,
+  .partners-section,
+  .onboarding-section,
+  .announcements-hub-section,
+  .wizard-section,
+  .projects-board-section {
+    padding: 40px 0;
+  }
+
+  .press-venues-section {
+    padding: 40px 0 0;
+  }
+
+  .section-header-bar,
+  .project-match-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .featured-event-spotlight,
+  .cream-panel,
+  .application-card,
+  .faq-box,
+  .campus-contact-card,
+  .dossier-card,
+  .live-call-card,
+  .project-board-card,
+  .sponsor-card,
+  .ann-item-card,
+  .committee-card {
+    padding: 18px 16px;
+  }
+
+  /* Yatay Kaydırmalı Filtreler, Film Şeridi & Kart Rayları */
+  .myh-filter-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .myh-filter-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .filter-tab-btn {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    padding: 8px 13px;
+    font-size: 12.5px;
+  }
+
+  .filmstrip-toolbar,
+  .events-deck-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .filmstrip-controls {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .filmstrip-frame {
+    flex: 0 0 min(76vw, 255px);
+    height: 185px;
+  }
+
+  .event-slide-card {
+    flex: 0 0 min(86vw, 340px);
+  }
+
+  .card-mini-carousel {
+    height: 205px;
+  }
+
+  .stream-tabs-row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    justify-content: flex-start;
+    scrollbar-width: none;
+  }
+
+  .stream-tabs-row::-webkit-scrollbar {
+    display: none;
+  }
+
+  .stream-tab {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    padding: 10px 14px;
+    font-size: 13.5px;
+  }
+
+  .stream-carousel-shell {
+    grid-template-columns: 1fr;
+  }
+
+  #stream-prev-btn,
+  #stream-next-btn {
+    display: none;
+  }
+
+  .stream-pub-card,
+  .stream-school-card,
+  .stream-roadmap-card {
+    flex: 0 0 min(84vw, 310px);
+  }
+
+  /* Tek Sütunlu Mobil Izgaralar */
+  .hero-highlights-grid,
+  .pillar-cards-grid,
+  .committees-grid,
+  .sponsorship-grid,
+  .team-grid,
+  .partners-strip,
+  .onboarding-steps,
+  .form-two-col,
+  .footer-top-grid,
+  .announcements-cards-grid,
+  .wiz-options-list,
+  .speakers-roster-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .myh-pillar-card {
+    grid-template-columns: 58px minmax(0, 1fr);
+    gap: 14px;
+    padding: 18px 16px;
+  }
+
+  .pillar-vertical-badge {
+    min-height: 128px;
+  }
+
+  /* Sayılarla MYH */
+  .numbers-carousel-row {
+    grid-template-columns: 28px minmax(0, 1fr) 28px;
+    gap: 8px;
+  }
+
+  .numbers-columns {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 16px;
+  }
+
+  .number-col {
+    padding: 8px 10px;
+  }
+
+  .number-col:nth-child(2) {
+    border-right: none;
+  }
+
+  .number-val {
+    font-size: 1.65rem;
+  }
+
+  .number-lbl {
+    font-size: 12.5px;
+  }
+
+  /* Basın Kiti, Mekânlar & Proje Kart Alt Satırı */
+  .brand-swatches-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .brand-asset-row,
+  .venue-row,
+  .pbc-foot {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .brand-asset-row .btn-card-primary,
+  .venue-row .btn-card-lightbox,
+  .pbc-foot .btn-card-primary {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+
+  /* Alt Sayfalar (#/basvuru, #/panel) ve Modallar */
+  .subpage-topbar-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .subpage-breadcrumb {
+    flex-wrap: wrap;
+    font-size: 11.5px;
+  }
+
+  .app-page-body {
+    padding-top: 22px;
+  }
+
+  .adm-ev-item {
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .adm-ev-item img {
+    width: 56px;
+    height: 46px;
+  }
+
+  .adm-ev-btns {
+    grid-column: 1 / -1;
+    justify-content: flex-end;
+    width: 100%;
+    padding-top: 6px;
+    border-top: 1px solid #eee2d0;
+  }
+
+  .pu-url-row {
+    flex-direction: column;
+  }
+
+  .pu-thumbs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .te-row {
+    grid-template-columns: 1fr;
+  }
+
+  .cream-drawer {
+    max-width: 100%;
+    padding: 20px 18px;
+  }
+
+  .myh-modal {
+    padding: 10px;
+  }
+
+  .dialog-box,
+  .lightbox-shell {
+    padding: 16px 14px;
+    max-height: 92vh;
+  }
+
+  .lightbox-top {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .lightbox-top h3 {
+    font-size: 15px;
+  }
+
+  .lightbox-stage {
+    grid-template-columns: 28px minmax(0, 1fr) 28px;
+    gap: 6px;
+    min-height: 220px;
+  }
+
+  .lb-img-wrap {
+    height: 42vh;
+  }
+
+  /* Footer & Yukarı Çık Butonu Çakışma Önlemi */
+  .myh-footer {
+    padding: 36px 0 76px;
+  }
+
+  .page-to-top {
+    width: 40px;
+    height: 40px;
+    right: 14px;
+    bottom: 14px;
+  }
+}
+
+/* 4. Ultra-Dar Ekranlı Telefonlar (<= 375px: 320px iPhone SE dahil sıfır taşma) */
+@media (max-width: 375px) {
+  .myh-container {
+    padding: 0 12px;
+  }
+
+  .club-logo-circle {
+    width: 34px;
+    height: 34px;
+  }
+
+  .brand-divider,
+  #theme-toggle-btn {
+    display: none;
+  }
+
+  .myh-wordmark-svg {
+    height: 19px;
+    max-width: 96px;
+  }
+
+  .hero-bottom-tabs {
     grid-template-columns: 1fr;
   }
 }

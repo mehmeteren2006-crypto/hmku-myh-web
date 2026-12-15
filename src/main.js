@@ -168,11 +168,12 @@ function enableDragScroll(container) {
 function applyTheme() {
   document.body.classList.toggle('light-mode', state.theme === 'light');
   document.body.classList.toggle('tactical-dark', state.theme === 'tactical');
+  const themeText =
+    state.theme === 'crimson' ? 'BORDO' : state.theme === 'tactical' ? 'TAKTİK' : 'AÇIK';
   const lbl = document.getElementById('theme-mode-label');
-  if (lbl) {
-    lbl.textContent =
-      state.theme === 'crimson' ? 'BORDO' : state.theme === 'tactical' ? 'TAKTİK' : 'AÇIK';
-  }
+  if (lbl) lbl.textContent = themeText;
+  const drawerLbl = document.getElementById('drawer-theme-label');
+  if (drawerLbl) drawerLbl.textContent = themeText;
   localStorage.setItem('hmku_myh_theme', state.theme);
 }
 
@@ -186,7 +187,10 @@ function cycleTheme() {
 function applyI18n() {
   const dict = UI_STRINGS[state.lang];
   document.documentElement.lang = state.lang;
-  document.getElementById('lang-label').textContent = state.lang.toUpperCase();
+  const upperLang = state.lang.toUpperCase();
+  document.getElementById('lang-label').textContent = upperLang;
+  const drawerLang = document.getElementById('drawer-lang-label');
+  if (drawerLang) drawerLang.textContent = upperLang;
   document.querySelectorAll('[data-i18n]').forEach((el) => {
     const key = el.getAttribute('data-i18n');
     if (dict[key]) el.textContent = dict[key];
@@ -1430,12 +1434,15 @@ function bindGlobalEvents() {
   });
 
   document.getElementById('theme-toggle-btn').addEventListener('click', cycleTheme);
+  document.getElementById('drawer-theme-btn')?.addEventListener('click', cycleTheme);
 
-  document.getElementById('lang-toggle-btn').addEventListener('click', () => {
+  const toggleLanguage = () => {
     state.lang = state.lang === 'tr' ? 'en' : 'tr';
     applyI18n();
     renderAll();
-  });
+  };
+  document.getElementById('lang-toggle-btn').addEventListener('click', toggleLanguage);
+  document.getElementById('drawer-lang-btn')?.addEventListener('click', toggleLanguage);
 
   // Sağ Çekmece Menü
   const drawer = document.getElementById('drawer-backdrop');
@@ -1591,6 +1598,10 @@ function bindGlobalEvents() {
   }
 
   document.getElementById('open-search-btn').addEventListener('click', openSearchPalette);
+  document.getElementById('drawer-search-btn')?.addEventListener('click', () => {
+    drawer.hidden = true;
+    openSearchPalette();
+  });
   document.getElementById('close-search-btn').addEventListener('click', () => {
     searchModal.hidden = true;
   });

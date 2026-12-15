@@ -824,7 +824,7 @@ export function renderApplicationPage({
           id="lookup-query-input"
           placeholder="Referans Kodu (MYH-...) veya Öğrenci No girin"
           required
-          style="flex:1;min-width:240px;padding:11px 14px;border:2px solid #9d3731;font-size:14.5px;"
+          style="flex:1 1 200px;min-width:0;width:100%;padding:11px 14px;border:2px solid #9d3731;font-size:14.5px;"
         />
         <button type="submit" class="btn-charcoal-lg">Kaydı Sorgula</button>
       </form>
