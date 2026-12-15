@@ -1,4 +1,4 @@
-import { EVENT_CATEGORIES, ZIRVE_26_SPEAKERS } from './data/eventsData.js';
+﻿import { EVENT_CATEGORIES, ZIRVE_26_SPEAKERS } from './data/eventsData.js';
 import {
   HERO_TABS,
   MYH_PILLAR_CARDS,
@@ -492,7 +492,7 @@ function renderFeaturedEventSpotlight() {
             src="${escapeHtml(src)}"
             alt="${escapeHtml(ev.titleTr)} - Kare ${idx + 1}"
             loading="${idx < 4 ? 'eager' : 'lazy'}"
-            onerror="this.onerror=null;this.src='${escapeHtml(ev.fallbackCover || '/images/brand/mkumyh-club-emblem.svg')}';"
+            onerror="this.onerror=null;this.src='${escapeHtml(ev.fallbackCover || './images/brand/mkumyh-club-emblem.svg')}';"
           />
           <span class="frame-index-pill">KARE ${String(idx + 1).padStart(2, '0')} / ${String(ev.photos.length).padStart(2, '0')}</span>
           <span class="frame-zoom-pill">Tam Ekran</span>
@@ -651,7 +651,7 @@ function renderHorizontalEventsDeck() {
                 src="${escapeHtml(src)}"
                 alt="${escapeHtml(ev.titleTr)} - ${idx + 1}"
                 loading="lazy"
-                onerror="this.onerror=null;this.src='${escapeHtml(ev.fallbackCover || '/images/brand/mkumyh-club-emblem.svg')}';"
+                onerror="this.onerror=null;this.src='${escapeHtml(ev.fallbackCover || './images/brand/mkumyh-club-emblem.svg')}';"
               />
             </div>
           `
@@ -896,7 +896,7 @@ function renderLightbox() {
   const mainImg = document.getElementById('lb-main-img');
   mainImg.onerror = () => {
     mainImg.onerror = null;
-    mainImg.src = ev.fallbackCover || '/images/brand/mkumyh-club-emblem.svg';
+    mainImg.src = ev.fallbackCover || './images/brand/mkumyh-club-emblem.svg';
   };
   mainImg.src = ev.photos[idx];
   mainImg.alt = `${ev.titleTr} - Kare ${idx + 1}`;
@@ -906,7 +906,7 @@ function renderLightbox() {
     .map(
       (src, i) => `
         <button type="button" class="lb-thumb ${i === idx ? 'is-active' : ''}" data-lb-idx="${i}">
-          <img src="${escapeHtml(src)}" alt="Kare ${i + 1}" onerror="this.onerror=null;this.src='${escapeHtml(ev.fallbackCover || '/images/brand/mkumyh-club-emblem.svg')}';" />
+          <img src="${escapeHtml(src)}" alt="Kare ${i + 1}" onerror="this.onerror=null;this.src='${escapeHtml(ev.fallbackCover || './images/brand/mkumyh-club-emblem.svg')}';" />
         </button>
       `
     )

@@ -1,4 +1,4 @@
-/**
+﻿/**
  * HMKÜ MYH Proje Pazarı, Yarışma Takımı İlanları, Kurumsal Basın Kiti ve Kampüs Mekân Rehberi
  */
 
@@ -95,19 +95,19 @@ export const BRAND_PRESS_KIT = {
     {
       title: 'HMKÜ MYH Öğrenci Kulübü Arması (SVG)',
       desc: 'Afiş, paydaş duyurusu ve dijital ortaklık kullanımları için ölçeklenebilir vektörel kulüp arması.',
-      path: '/images/brand/mkumyh-club-emblem.svg',
+      path: './images/brand/mkumyh-club-emblem.svg',
       filename: 'hmku-myh-kulup-armasi.svg'
     },
     {
       title: 'Milli Yetkinlik Hamlesi Logosu — Koyu Zemin (SVG)',
       desc: 'Bordo ve koyu zeminli tasarımlar için beyaz vektörel tipografik logo.',
-      path: '/images/brand/myh-official-white.svg',
+      path: './images/brand/myh-official-white.svg',
       filename: 'milli-yetkinlik-hamlesi-beyaz.svg'
     },
     {
       title: 'Milli Yetkinlik Hamlesi Logosu — Açık Zemin (SVG)',
       desc: 'Krem ve beyaz zeminli belgeler için çift tonlu (bordo yıldız + antrasit) resmi vektörel logo.',
-      path: '/images/brand/myh-official-crimson.svg',
+      path: './images/brand/myh-official-crimson.svg',
       filename: 'milli-yetkinlik-hamlesi-kurumsal.svg'
     }
   ]

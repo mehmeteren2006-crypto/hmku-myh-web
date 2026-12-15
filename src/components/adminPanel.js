@@ -1,4 +1,4 @@
-import { EVENT_CATEGORIES, ZIRVE_26_SPEAKERS } from '../data/eventsData.js';
+﻿import { EVENT_CATEGORIES, ZIRVE_26_SPEAKERS } from '../data/eventsData.js';
 import { CAMPUS_VENUES, BRAND_PRESS_KIT } from '../data/projectsData.js';
 import { Store, compressImageFile, downloadCsv, downloadTextFile } from '../utils/storage.js';
 import { Icons } from '../utils/icons.js';
@@ -339,8 +339,8 @@ export function renderAdminPanel({
                 (ev, idx) => `
                 <div class="adm-ev-item">
                   <img
-                    src="${esc(ev.photos?.[0] || ev.fallbackCover || '/images/brand/mkumyh-club-emblem.svg')}"
-                    onerror="this.onerror=null;this.src='/images/brand/mkumyh-club-emblem.svg';"
+                    src="${esc(ev.photos?.[0] || ev.fallbackCover || './images/brand/mkumyh-club-emblem.svg')}"
+                    onerror="this.onerror=null;this.src='./images/brand/mkumyh-club-emblem.svg';"
                     alt=""
                   />
                   <div class="adm-ev-info">
@@ -406,7 +406,7 @@ export function renderAdminPanel({
       const photos =
         panelState.draftPhotos.length > 0
           ? [...panelState.draftPhotos]
-          : ['/images/brand/mkumyh-club-emblem.svg'];
+          : ['./images/brand/mkumyh-club-emblem.svg'];
 
       const newObj = {
         id: editingEv ? editingEv.id : `etkinlik-${Date.now()}`,

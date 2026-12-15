@@ -1,10 +1,10 @@
-/**
+﻿/**
  * @mkumyh Resmi Instagram Hesabından Derlenen Gerçek Etkinlikler ve Çoklu Fotoğraf Albümleri
  * Her kayıtta kurumsal belge kodu (docCode), konuşmacı/oturum detayları ve tam fotoğraf dizisi yer alır.
  */
 
 const rangePhotos = (folder, count, ext = 'jpg') =>
-  Array.from({ length: count }, (_, i) => `/images/events/${folder}/${String(i + 1).padStart(2, '0')}.${ext}`);
+  Array.from({ length: count }, (_, i) => `./images/events/${folder}/${String(i + 1).padStart(2, '0')}.${ext}`);
 
 export const EVENT_CATEGORIES = [
   { id: 'all', labelTr: 'Tüm Faaliyetler', labelEn: 'All Operations' },
@@ -16,15 +16,15 @@ export const EVENT_CATEGORIES = [
 ];
 
 export const ZIRVE_26_SPEAKERS = [
-  { name: 'Prof. Dr. Itır Erhart', handle: '@itirerhart', topic: 'Yapay Zekâ Çağında İyilik, Sorumluluk ve İnsan Olmanın Anlamı', poster: '/images/events/zamansiz-konusmacilar/02-itir-erhart.jpg' },
-  { name: 'Ozan Sihay', handle: '@ozansihay', topic: 'Üretken Yapay Zekâ, Sinema ve Yaratıcı Üretim Biçimlerinin Dönüşümü', poster: '/images/events/zamansiz-konusmacilar/03-ozan-sihay.jpg' },
-  { name: 'Melih Elidüzgün', handle: '@meliheliduzgun', topic: 'Geleceğin Çalışma Dünyası ve Yeni Nesil İnsani Yetkinlikler', poster: '/images/events/zamansiz-konusmacilar/04-melih-eliduzgun.jpg' },
-  { name: 'Ali Başoğlu', handle: '@alidelon97', topic: 'Dijital Dünyada İçerik, Algı ve Gerçekliği Ayırt Etmek', poster: '/images/events/zamansiz-konusmacilar/05-ali-basoglu.jpg' },
-  { name: 'Hakan Bilgin', handle: '@hbilgin', topic: 'Alışkanlıklardan Seçimlere: Kararlarımız Gerçekten Bize mi Ait?', poster: '/images/events/zamansiz-konusmacilar/06-hakan-bilgin.jpg' },
-  { name: 'Eda Horozlu', handle: '@edahorozlu', topic: 'Fizik ve Nörobilim Perspektifinden İnsan Davranışı ve Karar Mekanizmaları', poster: '/images/events/zamansiz-konusmacilar/07-eda-horozlu.jpg' },
-  { name: 'Mehmet Kaya', handle: '@mkaya.neuromarketing', topic: 'Algoritmalar Çağında Güven Duygusu, Nöropazarlama ve Sahicilik', poster: '/images/events/zamansiz-konusmacilar/08-mehmet-kaya.jpg' },
-  { name: 'Zeynep Küçük', handle: '@woman.engineer', topic: 'Teknoloji Geleceği Şekillendirirken Mühendislikte İnsanın Yeri', poster: '/images/events/zamansiz-konusmacilar/09-zeynep-kucuk.jpg' },
-  { name: 'Emre Uzunboy', handle: '@emreuzunboy', topic: 'Ekranın İçinde Büyüyen Nesil: Görünür Olurken Kendin Kalabilmek', poster: '/images/events/zamansiz-konusmacilar/10-emre-uzunboy.jpg' }
+  { name: 'Prof. Dr. Itır Erhart', handle: '@itirerhart', topic: 'Yapay Zekâ Çağında İyilik, Sorumluluk ve İnsan Olmanın Anlamı', poster: './images/events/zamansiz-konusmacilar/02-itir-erhart.jpg' },
+  { name: 'Ozan Sihay', handle: '@ozansihay', topic: 'Üretken Yapay Zekâ, Sinema ve Yaratıcı Üretim Biçimlerinin Dönüşümü', poster: './images/events/zamansiz-konusmacilar/03-ozan-sihay.jpg' },
+  { name: 'Melih Elidüzgün', handle: '@meliheliduzgun', topic: 'Geleceğin Çalışma Dünyası ve Yeni Nesil İnsani Yetkinlikler', poster: './images/events/zamansiz-konusmacilar/04-melih-eliduzgun.jpg' },
+  { name: 'Ali Başoğlu', handle: '@alidelon97', topic: 'Dijital Dünyada İçerik, Algı ve Gerçekliği Ayırt Etmek', poster: './images/events/zamansiz-konusmacilar/05-ali-basoglu.jpg' },
+  { name: 'Hakan Bilgin', handle: '@hbilgin', topic: 'Alışkanlıklardan Seçimlere: Kararlarımız Gerçekten Bize mi Ait?', poster: './images/events/zamansiz-konusmacilar/06-hakan-bilgin.jpg' },
+  { name: 'Eda Horozlu', handle: '@edahorozlu', topic: 'Fizik ve Nörobilim Perspektifinden İnsan Davranışı ve Karar Mekanizmaları', poster: './images/events/zamansiz-konusmacilar/07-eda-horozlu.jpg' },
+  { name: 'Mehmet Kaya', handle: '@mkaya.neuromarketing', topic: 'Algoritmalar Çağında Güven Duygusu, Nöropazarlama ve Sahicilik', poster: './images/events/zamansiz-konusmacilar/08-mehmet-kaya.jpg' },
+  { name: 'Zeynep Küçük', handle: '@woman.engineer', topic: 'Teknoloji Geleceği Şekillendirirken Mühendislikte İnsanın Yeri', poster: './images/events/zamansiz-konusmacilar/09-zeynep-kucuk.jpg' },
+  { name: 'Emre Uzunboy', handle: '@emreuzunboy', topic: 'Ekranın İçinde Büyüyen Nesil: Görünür Olurken Kendin Kalabilmek', poster: './images/events/zamansiz-konusmacilar/10-emre-uzunboy.jpg' }
 ];
 
 export const CLUB_EVENTS = [
@@ -50,7 +50,7 @@ export const CLUB_EVENTS = [
       'Hatay’da İskenderun Teknik Üniversitesi ev sahipliğinde, HMKÜ Millî Yetkinlik Hamlesi Öğrenci Topluluğu, HMKÜ Ar-Ge Topluluğu ve Zamansız paydaşlığında tam gün süren kapsamlı bir düşünce ve teknoloji buluşması gerçekleştirdik. “Yapay Zekâ Çağında İnsan Olmak” başlığı altında; nörobilimden üretken yapay zekâya, mühendislik etiğinden dijital gerçeklik algısına uzanan 9 oturumda yüzlerce üniversiteli genci konuşmacılarla buluşturduk.',
     instagramUrl: 'https://www.instagram.com/zamansiz.co_/p/DeXLGXyCFV8/',
     photos: rangePhotos('zamansiz-zirve-26', 20, 'jpg'),
-    fallbackCover: '/images/posts-thumb/post-10.jpg'
+    fallbackCover: './images/posts-thumb/post-10.jpg'
   },
   {
     id: 'zamansiz-iste-ekip',
@@ -73,7 +73,7 @@ export const CLUB_EVENTS = [
       'Büyük ölçekli bir bölgesel zirvenin mutfağında yer alan kulüp üyelerimiz; sahne akış kontrolü, konuşmacı ağırlama protokolü, katılımcı yönlendirme ve üniversiteler arası koordinasyon süreçlerini bizzat sahada yönetti. Öğrencilerin operasyonel liderlik ve kriz yönetimi yetkinliklerini gerçek bir organizasyonda pekiştirdiği saha belgeseli.',
     instagramUrl: 'https://www.instagram.com/mkumyh/p/DehCiAVCE3U/',
     photos: rangePhotos('zamansiz-iste-ekip', 17, 'jpg'),
-    fallbackCover: '/images/posts-thumb/post-09.jpg'
+    fallbackCover: './images/posts-thumb/post-09.jpg'
   },
   {
     id: 'devfest-hatay-2026',
@@ -95,8 +95,8 @@ export const CLUB_EVENTS = [
     fullDescriptionTr:
       'GDG Hatay ev sahipliğinde Hatay ve İskenderun’daki 16 teknik ve akademik öğrenci topluluğunun güç birliğiyle gerçekleştirilen DevFest Hatay 2026’da HMKÜ Millî Yetkinlik Hamlesi Öğrenci Topluluğu olarak resmi paydaşlar arasında yerimizi aldık. Üyelerimizin yazılım geliştirme, bulut teknolojileri ve üretken yapay zekâ ekosistemindeki mühendislerle doğrudan tanışmasını sağladık.',
     instagramUrl: 'https://www.instagram.com/mkumyh/p/DgIre-soUMP/',
-    photos: ['/images/events/devfest-hatay-2026/01.jpg', '/images/posts-thumb/post-00.jpg'],
-    fallbackCover: '/images/posts-thumb/post-00.jpg'
+    photos: ['./images/events/devfest-hatay-2026/01.jpg', './images/posts-thumb/post-00.jpg'],
+    fallbackCover: './images/posts-thumb/post-00.jpg'
   },
   {
     id: 'teknofest-saha',
@@ -118,8 +118,8 @@ export const CLUB_EVENTS = [
     fullDescriptionTr:
       'MKÜ TEKNOFEST Topluluğu iş birliğiyle gerçekleştirdiğimiz saha ziyaretinde; Türkiye’nin milli teknoloji ve savunma sanayii hamlesinin somut çıktılarını yerinde gözlemledik. Hava platformlarından deniz sistemlerine, öğrenci yarışma stantlarından Savunma Sanayii Başkanlığı paydaş alanlarına kadar edindiğimiz teknik gözlemleri kampüs içi proje takımlarımızın yol haritasına aktardık.',
     instagramUrl: 'https://www.instagram.com/mkumyh/p/Dd8bzUIggrc/',
-    photos: [...rangePhotos('teknofest-saha', 9, 'webp'), '/images/posts-thumb/post-16.jpg'],
-    fallbackCover: '/images/posts-thumb/post-17.jpg'
+    photos: [...rangePhotos('teknofest-saha', 9, 'webp'), './images/posts-thumb/post-16.jpg'],
+    fallbackCover: './images/posts-thumb/post-17.jpg'
   },
   {
     id: 'cop31-iklim-zirvesi',
@@ -141,8 +141,8 @@ export const CLUB_EVENTS = [
     fullDescriptionTr:
       'Geleceğin mühendislik ve yönetim yetkinliklerinin ayrılmaz bir parçası olan enerji dönüşümü ve sürdürülebilirlik başlığında HMKÜ Ar-Ge Topluluğu ile ortak saha prodüksiyonu yürüttük. Akademisyenlerimizin ve öğrencilerimizin COP31 sürecine dair teknik ve toplumsal değerlendirmelerini kayıt altına alarak dijital mecralarımızda yayımladık.',
     instagramUrl: 'https://www.instagram.com/hmkuargetoplulugu/reel/DfzljvsoKQ3/',
-    photos: ['/images/posts-thumb/post-01.jpg', '/images/posts-thumb/post-02.jpg'],
-    fallbackCover: '/images/posts-thumb/post-01.jpg'
+    photos: ['./images/posts-thumb/post-01.jpg', './images/posts-thumb/post-02.jpg'],
+    fallbackCover: './images/posts-thumb/post-01.jpg'
   },
   {
     id: 'kampus-tanitim-standi',
@@ -165,13 +165,13 @@ export const CLUB_EVENTS = [
       'Güz dönemi başlangıcında kampüs tanıtım standımızda farklı fakültelerden öğrencilerle birebir görüşerek kulüp çalışma modelimizi, Savunma Gelişim eğitim modüllerini ve yarışma takımlarımızı anlattık. Stant haftasının hemen ardından ilk genel kurul ve komite koordinasyon toplantımızı yaparak dönem içi görev dağılımlarını netleştirdik.',
     instagramUrl: 'https://www.instagram.com/mkumyh/reel/DehQHGIo8hR/',
     photos: [
-      '/images/posts-thumb/post-08.jpg',
-      '/images/posts-thumb/post-07.jpg',
-      '/images/posts-thumb/post-06.jpg',
-      '/images/posts-thumb/post-05.jpg',
-      '/images/posts-thumb/post-11.jpg'
+      './images/posts-thumb/post-08.jpg',
+      './images/posts-thumb/post-07.jpg',
+      './images/posts-thumb/post-06.jpg',
+      './images/posts-thumb/post-05.jpg',
+      './images/posts-thumb/post-11.jpg'
     ],
-    fallbackCover: '/images/posts-thumb/post-08.jpg'
+    fallbackCover: './images/posts-thumb/post-08.jpg'
   },
   {
     id: 'zamansiz-konusmacilar',
@@ -195,18 +195,18 @@ export const CLUB_EVENTS = [
       'Zirve öncesinde her bir konuşmacımızın uzmanlık alanını temel bir felsefi ve teknik soru etrafında çerçevelediğimiz 9 bölümlük içerik dizisi: Prof. Dr. Itır Erhart, Ozan Sihay, Melih Elidüzgün, Ali Başoğlu, Hakan Bilgin, Eda Horozlu, Mehmet Kaya, Zeynep Küçük ve Emre Uzunboy.',
     instagramUrl: 'https://www.instagram.com/zamansiz.co_/p/DeMmPxNIQ37/',
     photos: [
-      '/images/events/zamansiz-konusmacilar/01-mekan-afis.jpg',
-      '/images/events/zamansiz-konusmacilar/02-itir-erhart.jpg',
-      '/images/events/zamansiz-konusmacilar/03-ozan-sihay.jpg',
-      '/images/events/zamansiz-konusmacilar/04-melih-eliduzgun.jpg',
-      '/images/events/zamansiz-konusmacilar/05-ali-basoglu.jpg',
-      '/images/events/zamansiz-konusmacilar/06-hakan-bilgin.jpg',
-      '/images/events/zamansiz-konusmacilar/07-eda-horozlu.jpg',
-      '/images/events/zamansiz-konusmacilar/08-mehmet-kaya.jpg',
-      '/images/events/zamansiz-konusmacilar/09-zeynep-kucuk.jpg',
-      '/images/events/zamansiz-konusmacilar/10-emre-uzunboy.jpg'
+      './images/events/zamansiz-konusmacilar/01-mekan-afis.jpg',
+      './images/events/zamansiz-konusmacilar/02-itir-erhart.jpg',
+      './images/events/zamansiz-konusmacilar/03-ozan-sihay.jpg',
+      './images/events/zamansiz-konusmacilar/04-melih-eliduzgun.jpg',
+      './images/events/zamansiz-konusmacilar/05-ali-basoglu.jpg',
+      './images/events/zamansiz-konusmacilar/06-hakan-bilgin.jpg',
+      './images/events/zamansiz-konusmacilar/07-eda-horozlu.jpg',
+      './images/events/zamansiz-konusmacilar/08-mehmet-kaya.jpg',
+      './images/events/zamansiz-konusmacilar/09-zeynep-kucuk.jpg',
+      './images/events/zamansiz-konusmacilar/10-emre-uzunboy.jpg'
     ],
-    fallbackCover: '/images/posts-thumb/post-12.jpg'
+    fallbackCover: './images/posts-thumb/post-12.jpg'
   },
   {
     id: 'kampus-vize-haftasi',
@@ -229,7 +229,7 @@ export const CLUB_EVENTS = [
       'Medya ve Tasarım Komitemiz tarafından hazırlanan 5 karelik sınav haftası iletişim serisiyle; yoğun ders temposundaki üyelerimizle dinamik bir bağ kurduk ve sınav haftası sonrasındaki teknik etkinlik takvimimizin hazırlıklarını paylaştık.',
     instagramUrl: 'https://www.instagram.com/mkumyh/p/DfMULf5iJcr/',
     photos: rangePhotos('kampus-vize-haftasi', 5, 'webp'),
-    fallbackCover: '/images/posts-thumb/post-04.jpg'
+    fallbackCover: './images/posts-thumb/post-04.jpg'
   },
   {
     id: '10-kasim-anma',
@@ -251,7 +251,7 @@ export const CLUB_EVENTS = [
     fullDescriptionTr:
       'Cumhuriyetimizin kurucusu Gazi Mustafa Kemal Atatürk’ü, ebediyete intikalinin 88. yıl dönümünde saygı, minnet ve özlemle anıyoruz. Hatay Mustafa Kemal Üniversitesi Millî Yetkinlik Hamlesi Öğrenci Kulübü olarak; açtığı yolda, gösterdiği hedeflere durmadan yürüyeceğimize olan inancımızla hatırasını ve ilkelerini yaşatmaya devam edeceğiz.',
     instagramUrl: 'https://www.instagram.com/mkumyh/p/DfjHvSuoTqY/',
-    photos: ['/images/events/10-kasim-anma/01.webp', '/images/posts-thumb/post-03.jpg'],
-    fallbackCover: '/images/posts-thumb/post-03.jpg'
+    photos: ['./images/events/10-kasim-anma/01.webp', './images/posts-thumb/post-03.jpg'],
+    fallbackCover: './images/posts-thumb/post-03.jpg'
   }
 ];

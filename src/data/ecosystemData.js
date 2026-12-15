@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Ulusal Milli Yetkinlik Hamlesi Ekosistemi + Yurt İçi / Yurt Dışı Üst Düzey Öğrenci Topluluğu Özellikleri
  * (MIT / Stanford / IEEE Student Branch / İTÜ / ODTÜ / SSB Savunma Sanayii Akademi standartları)
  */
@@ -87,7 +87,7 @@ export const MYH_PILLAR_CARDS = [
     id: 'savunma-gelisim',
     ribbonTop: 'Savunma',
     ribbonMain: 'GELİŞİM',
-    badgeImg: '/images/myh-official/savunma-gelisim.png',
+    badgeImg: './images/myh-official/savunma-gelisim.png',
     titleTr: 'Savunma Gelişim & Dijital Akademi',
     titleEn: 'Defense Development & Digital Academy',
     descTr:
@@ -101,7 +101,7 @@ export const MYH_PILLAR_CARDS = [
     id: 'savunma-kariyer',
     ribbonTop: 'Savunma',
     ribbonMain: 'KARİYER',
-    badgeImg: '/images/myh-official/savunma-kariyer.png',
+    badgeImg: './images/myh-official/savunma-kariyer.png',
     titleTr: 'Savunma Kariyer & Staj Köprüsü',
     titleEn: 'Defense Career & Internship Portal',
     descTr:
@@ -115,7 +115,7 @@ export const MYH_PILLAR_CARDS = [
     id: 'proje-takimlari',
     ribbonTop: 'HMKÜ Proje',
     ribbonMain: 'ATÖLYESİ',
-    badgeImg: '/images/myh-official/kurumsal-akademi-birligi.png',
+    badgeImg: './images/myh-official/kurumsal-akademi-birligi.png',
     titleTr: 'TEKNOFEST, TÜBİTAK & ÜNİDES Takımları',
     titleEn: 'TEKNOFEST, TÜBİTAK & Project Teams',
     descTr:
@@ -209,42 +209,42 @@ export const PUBLICATIONS_AND_GUIDES = [
   {
     tag: 'RESMİ YAYIN · MYH',
     title: 'Akademi Bülten',
-    image: '/images/myh-official/akademibulten.webp',
+    image: './images/myh-official/akademibulten.webp',
     desc: 'Savunma Sanayii Akademi tarafından haftalık olarak yayımlanan stratejik teknoloji, kuantum, siber dayanıklılık ve kritik malzeme analiz bültenleri.',
     url: 'https://milliyetkinlikhamlesi.com.tr/yayinlar/akademi-bulten'
   },
   {
     tag: 'RESMİ YAYIN · MYH',
     title: 'MYH Mercek',
-    image: '/images/myh-official/myh-mercek.jpg',
+    image: './images/myh-official/myh-mercek.jpg',
     desc: 'Geleceğin mühendislik ve liderlik yetkinliklerini derinlemesine inceleyen tematik odak dosyaları ve sektörel perspektif serisi.',
     url: 'https://milliyetkinlikhamlesi.com.tr/yayinlar/myh-mercek'
   },
   {
     tag: 'RESMİ YAYIN · MYH',
     title: 'Akademi Rapor',
-    image: '/images/myh-official/akademirapor.webp',
+    image: './images/myh-official/akademirapor.webp',
     desc: 'İnsan kaynağı dönüşümü, yetkinlik haritaları ve küresel teknoloji ekosistemine dair kapsamlı araştırma raporları.',
     url: 'https://milliyetkinlikhamlesi.com.tr/yayinlar/akademi-rapor'
   },
   {
     tag: 'HMKÜ ÖĞRENCİ REHBERİ',
     title: 'TÜBİTAK 2209-A/B & TEKNOFEST Başlangıç Kiti',
-    image: '/images/myh-official/myh-egitim.jpg',
+    image: './images/myh-official/myh-egitim.jpg',
     desc: 'HMKÜ öğrencileri için proje önerisi hazırlama adımları, akademik danışman bulma rehberi, takım eşleştirme ve geçmiş dönem kontrol listesi.',
     url: '#uyelik'
   },
   {
     tag: 'KARİYER & STAJ REHBERİ',
     title: 'Savunma Sanayii Staj & Aday Mühendislik Takvimi',
-    image: '/images/myh-official/yetenek-zirvesi.jpg',
+    image: './images/myh-official/yetenek-zirvesi.jpg',
     desc: 'ASELSAN, TUSAŞ, ROKETSAN, HAVELSAN, STM ve BAYKAR başta olmak üzere ulusal staj programlarının başvuru dönemleri ve mülakat hazırlık notları.',
     url: '#uyelik'
   },
   {
     tag: 'DİJİTAL İÇERİK',
     title: 'MYH Podcast & Yetenek Söyleşileri',
-    image: '/images/myh-official/myh-podcast.jpg',
+    image: './images/myh-official/myh-podcast.jpg',
     desc: 'Sektör liderleri, insan kaynakları yöneticileri ve genç mühendislerin kariyer yolculuklarını aktardığı sesli/görüntülü yayın serisi.',
     url: 'https://milliyetkinlikhamlesi.com.tr/'
   }
